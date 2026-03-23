@@ -1,0 +1,47 @@
+2026-01-22 11:30:16,626 - AgentSkills - INFO - 正在启动 AgentSkills Server...
+2026-01-22 11:30:16,626 - AgentSkills - INFO - 已注册 2 个内部 Skill: weather, ai_query
+2026-01-22 11:30:16,627 - AgentSkills - INFO - Loaded MCP config from /Users/andy/Desktop/AgentSkill_Server/server/mcp/mcpclient/../mcp_servers.json
+2026-01-22 11:30:16,627 - AgentSkills - INFO - Loading MCP Server: amap-maps
+2026-01-22 11:30:16,627 - AgentSkills - INFO - Using stdio mode for MCP Server 'amap-maps'
+2026-01-22 11:30:16,627 - AgentSkills - INFO - Starting stdio MCP Server 'amap-maps' with command: npx -y @amap/amap-maps-mcp-server
+2026-01-22 11:30:18,238 - AgentSkills - INFO - Successfully connected to stdio MCP Server 'amap-maps', found 12 tools
+2026-01-22 11:30:18,238 - AgentSkills - INFO - Successfully loaded MCP Server 'amap-maps' with 12 tools
+2026-01-22 11:30:18,239 - AgentSkills - INFO - MCP Server loading complete: 1 connected, 0 failed (out of 1 total)
+2026-01-22 11:30:18,239 - AgentSkills - INFO - MCP Client Manager initialized successfully with 1 external MCP servers
+2026-01-22 11:30:18,239 - AgentSkills - INFO - 已连接 1 个外部 MCP Server: amap-maps
+2026-01-22 11:30:18,239 - AgentSkills - INFO - 外部 MCP 工具总数: 12
+2026-01-22 11:30:18,239 - AgentSkills - INFO - API Key 认证已启用，共 1 个有效密钥
+2026-01-22 11:30:38,431 - AgentSkills - INFO - 正在关闭 AgentSkills Server...
+2026-01-22 11:30:38,440 - AgentSkills - INFO - Disconnected from stdio MCP Server 'amap-maps' (Total requests: 2, Failed: 0)
+2026-01-22 11:30:38,440 - AgentSkills - INFO - All MCP clients closed
+2026-01-22 11:30:38,440 - AgentSkills - INFO - AgentSkills Server 已关闭
+2026-01-22 11:30:40,653 - AgentSkills - INFO - 正在启动 AgentSkills Server...
+2026-01-22 11:30:40,653 - AgentSkills - INFO - 已注册 2 个内部 Skill: weather, ai_query
+2026-01-22 11:30:40,654 - AgentSkills - INFO - Loaded MCP config from /Users/andy/Desktop/AgentSkill_Server/server/mcp/mcpclient/../mcp_servers.json
+2026-01-22 11:30:40,654 - AgentSkills - INFO - Loading MCP Server: amap-maps
+2026-01-22 11:30:40,654 - AgentSkills - INFO - Using stdio mode for MCP Server 'amap-maps'
+2026-01-22 11:30:40,654 - AgentSkills - INFO - Starting stdio MCP Server 'amap-maps' with command: npx -y @amap/amap-maps-mcp-server
+2026-01-22 11:30:42,042 - AgentSkills - INFO - Successfully connected to stdio MCP Server 'amap-maps', found 12 tools
+2026-01-22 11:30:42,042 - AgentSkills - INFO - Successfully loaded MCP Server 'amap-maps' with 12 tools
+2026-01-22 11:30:42,042 - AgentSkills - INFO - MCP Server loading complete: 1 connected, 0 failed (out of 1 total)
+2026-01-22 11:30:42,042 - AgentSkills - INFO - MCP Client Manager initialized successfully with 1 external MCP servers
+2026-01-22 11:30:42,042 - AgentSkills - INFO - 已连接 1 个外部 MCP Server: amap-maps
+2026-01-22 11:30:42,042 - AgentSkills - INFO - 外部 MCP 工具总数: 12
+2026-01-22 11:30:42,042 - AgentSkills - INFO - API Key 认证已启用，共 1 个有效密钥
+2026-01-22 11:32:04,176 - AgentSkills - INFO - 正在关闭 AgentSkills Server...
+2026-01-22 11:32:04,184 - AgentSkills - INFO - Disconnected from stdio MCP Server 'amap-maps' (Total requests: 2, Failed: 0)
+2026-01-22 11:32:04,185 - AgentSkills - INFO - All MCP clients closed
+2026-01-22 11:32:04,185 - AgentSkills - INFO - AgentSkills Server 已关闭
+2026-01-22 11:32:06,559 - AgentSkills - INFO - 正在启动 AgentSkills Server...
+2026-01-22 11:32:06,559 - AgentSkills - INFO - 已注册 2 个内部 Skill: weather, ai_query
+2026-01-22 11:32:06,559 - AgentSkills - INFO - Loaded MCP config from /Users/andy/Desktop/AgentSkill_Server/server/mcp/mcpclient/../mcp_servers.json
+2026-01-22 11:32:06,559 - AgentSkills - INFO - Loading MCP Server: amap-maps
+2026-01-22 11:32:06,559 - AgentSkills - INFO - Using stdio mode for MCP Server 'amap-maps'
+2026-01-22 11:32:06,559 - AgentSkills - INFO - Starting stdio MCP Server 'amap-maps' with command: npx -y @amap/amap-maps-mcp-server
+2026-01-22 11:32:08,226 - AgentSkills - INFO - Successfully connected to stdio MCP Server 'amap-maps', found 12 tools
+2026-01-22 11:32:08,226 - AgentSkills - INFO - Successfully loaded MCP Server 'amap-maps' with 12 tools
+2026-01-22 11:32:08,226 - AgentSkills - INFO - MCP Server loading complete: 1 connected, 0 failed (out of 1 total)
+2026-01-22 11:32:08,226 - AgentSkills - INFO - MCP Client Manager initialized successfully with 1 external MCP servers
+2026-01-22 11:32:08,226 - AgentSkills - INFO - 已连接 1 个外部 MCP Server: amap-maps
+2026-01-22 11:32:08,226 - AgentSkills - INFO - 外部 MCP 工具总数: 12
+2026-01-22 11:32:08,226 - AgentSkills - INFO - API Key 认证已启用，共 1 个有效密钥

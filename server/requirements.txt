@@ -1,0 +1,32 @@
+fastapi>=0.104.1
+uvicorn>=0.24.0
+pydantic-settings>=2.0.0
+colorlog>=6.7.0
+
+# 数据库相关
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0  # PostgreSQL 驱动
+asyncpg>=0.29.0  # 异步 PostgreSQL 驱动
+
+# HTTP客户端（用于 MCP HTTP/SSE 连接）
+httpx>=0.27.0  # 支持 HTTP/2 和连接池
+
+# LangChain相关
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+langchain-openai>=0.0.2
+
+# 数据验证
+pydantic>=2.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# JSON处理
+orjson>=3.9.0
+
+# MCP 相关
+# 注意：现在使用 HTTP/SSE 方式连接，不再需要 mcp SDK
+# 如果需要 stdio 方式，可以取消注释：
+# mcp>=1.0.0
